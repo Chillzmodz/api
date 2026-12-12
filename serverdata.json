@@ -3,7 +3,7 @@
   "min-version": "4.5.1",
   "min-console-version": "2.8.0",
   "discord-invite": "https://youtube.com/@chillzyttmodz",
-  "motd": "Added auto update and more mods",
+  "motd": "new update yay",
   "admins": [
     {
       "name": "Mrchicken",
@@ -76,8 +76,8 @@
   "detected-mods": [
     "Transparent Rig"
   ],
-  "poll": "What do i Add?",
-  "option-a": "More Mods",
-  "option-b": "More Xmas Mods",
+  "poll": "new update is out download it",
+  "option-a": "github.com/chillzmodz/skidalyth",
+  "option-b": "i have new update ",
   "patreon": []
 }
